@@ -1,0 +1,33 @@
+{
+  "data_type": "synthetic_xrf_record",
+  "sample_id": "SYN-XRF-elemental-missing",
+  "composition_type": "elemental",
+  "measurements": [
+    {
+      "analyte": "Ca",
+      "value": 29,
+      "unit": "wt%"
+    },
+    {
+      "analyte": "S",
+      "value": 18,
+      "unit": "wt%"
+    },
+    {
+      "analyte": "Fe",
+      "value": null,
+      "unit": "wt%",
+      "missing_reason": "not measured"
+    }
+  ],
+  "provenance": {
+    "source_name": "independent synthetic generator",
+    "ingestion_format": "json"
+  },
+  "generation_parameters": {
+    "case": "elemental-missing"
+  },
+  "expected_outputs": {
+    "synthetic_only": true
+  }
+}

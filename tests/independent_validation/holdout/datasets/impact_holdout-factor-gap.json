@@ -1,0 +1,15 @@
+{
+  "data_type": "synthetic_impact_inputs",
+  "sample_id": "SYN-IMPACT-holdout-factor-gap",
+  "freshwater_input_m3": 1.7,
+  "process_water_m3": 1.7,
+  "recovered_water_m3": 0.2,
+  "energy_kwh": null,
+  "recovered_product_kg": 1.4,
+  "generation_parameters": {
+    "scenario": "holdout-factor-gap"
+  },
+  "expected_outputs": {
+    "co2e": "unavailable_without_external emission factor"
+  }
+}

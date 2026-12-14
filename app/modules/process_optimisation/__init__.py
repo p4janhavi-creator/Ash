@@ -1,0 +1,1 @@
+"""Transparent bounded engineering optimisation."""

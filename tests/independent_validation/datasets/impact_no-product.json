@@ -1,0 +1,15 @@
+{
+  "data_type": "synthetic_impact_inputs",
+  "sample_id": "SYN-IMPACT-no-product",
+  "freshwater_input_m3": 0.4,
+  "process_water_m3": 0.4,
+  "recovered_water_m3": null,
+  "energy_kwh": 4,
+  "recovered_product_kg": null,
+  "generation_parameters": {
+    "scenario": "no-product"
+  },
+  "expected_outputs": {
+    "co2e": "unavailable_without_external emission factor"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "manifest_file": "../DATASET_MANIFEST.json",
+  "campaign": "ASH2MATERIAL independent validation",
+  "synthetic_only": true,
+  "development_fixture_policy": "Existing tests/fixtures are regression fixtures, not independent validation evidence.",
+  "generator_version": "independent-corpus-1.0",
+  "seed": 731942,
+  "dataset_count": 12,
+  "holdout_count": 4,
+  "holdout_policy": "Holdout files are stored separately and were run in the initial independent campaign. Any future fix confirmation must use a new holdout version.",
+  "dataset_ids": ["DV-XRD-uniform-low-noise", "DV-XRD-nonuniform-drift-overlap", "DV-XRD-missing-region-broad", "DV-XRD-holdout-shifted-noisy", "DV-XRD-holdout-low-signal", "DV-XRF-oxide-complete", "DV-XRF-elemental-missing", "DV-XRF-unit-boundary", "DV-XRF-holdout-conflict", "DV-IMPACT-metered-recovery", "DV-IMPACT-no-product", "DV-IMPACT-holdout-factor-gap"]
+}

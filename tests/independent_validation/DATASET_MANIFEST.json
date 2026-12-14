@@ -1,0 +1,291 @@
+{
+  "manifest_version": "1.0",
+  "campaign": "ASH2MATERIAL independent validation",
+  "classification": "all generated cases are synthetic software validation data, not field/lab observations",
+  "seed": 731942,
+  "generator": "tests/independent_validation/generators/generate_corpus.py",
+  "datasets": [
+    {
+      "dataset_id": "DV-XRD-uniform-low-noise",
+      "path": "datasets/xrd_uniform-low-noise.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "grid_points": 751,
+        "noise_sigma": 0.015,
+        "background": "flat",
+        "peaks": [
+          [
+            18.31,
+            0.8,
+            0.1
+          ],
+          [
+            37.42,
+            0.55,
+            0.22
+          ]
+        ]
+      },
+      "purpose": "independent synthetic diffraction algorithm and robustness case",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.185454+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "truth_peaks_2theta": [
+          18.31,
+          37.42
+        ],
+        "mineral_identity": "none asserted"
+      }
+    },
+    {
+      "dataset_id": "DV-XRD-nonuniform-drift-overlap",
+      "path": "datasets/xrd_nonuniform-drift-overlap.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "grid_points": 900,
+        "noise_sigma": 0.09,
+        "background": "linear",
+        "peaks": [
+          [
+            26.1,
+            0.65,
+            0.36
+          ],
+          [
+            26.42,
+            0.42,
+            0.29
+          ],
+          [
+            53.8,
+            0.2,
+            0.8
+          ]
+        ]
+      },
+      "purpose": "independent synthetic diffraction algorithm and robustness case",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.191740+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "truth_peaks_2theta": [
+          26.1,
+          26.42,
+          53.8
+        ],
+        "mineral_identity": "none asserted"
+      }
+    },
+    {
+      "dataset_id": "DV-XRD-missing-region-broad",
+      "path": "datasets/xrd_missing-region-broad.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "grid_points": 740,
+        "noise_sigma": 0.04,
+        "background": "curved",
+        "peaks": [
+          [
+            15.7,
+            0.4,
+            0.5
+          ],
+          [
+            48.3,
+            0.65,
+            0.72
+          ]
+        ]
+      },
+      "purpose": "independent synthetic diffraction algorithm and robustness case",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.195905+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "truth_peaks_2theta": [
+          15.7,
+          48.3
+        ],
+        "mineral_identity": "none asserted"
+      }
+    },
+    {
+      "dataset_id": "DV-XRD-holdout-shifted-noisy",
+      "path": "holdout/datasets/xrd_holdout-shifted-noisy.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "grid_points": 660,
+        "noise_sigma": 0.07,
+        "background": "linear",
+        "peaks": [
+          [
+            22.52,
+            0.75,
+            0.16
+          ],
+          [
+            43.11,
+            0.35,
+            0.38
+          ]
+        ]
+      },
+      "purpose": "independent synthetic diffraction algorithm and robustness case",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.199912+00:00",
+      "holdout": true,
+      "expected_outputs": {
+        "truth_peaks_2theta": [
+          22.52,
+          43.11
+        ],
+        "mineral_identity": "none asserted"
+      }
+    },
+    {
+      "dataset_id": "DV-XRD-holdout-low-signal",
+      "path": "holdout/datasets/xrd_holdout-low-signal.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "grid_points": 528,
+        "noise_sigma": 0.03,
+        "background": "flat",
+        "peaks": [
+          [
+            31.8,
+            0.06,
+            0.25
+          ]
+        ]
+      },
+      "purpose": "independent synthetic diffraction algorithm and robustness case",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.203222+00:00",
+      "holdout": true,
+      "expected_outputs": {
+        "truth_peaks_2theta": [
+          31.8
+        ],
+        "mineral_identity": "none asserted"
+      }
+    },
+    {
+      "dataset_id": "DV-XRF-oxide-complete",
+      "path": "datasets/xrf_oxide-complete.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "case": "oxide-complete"
+      },
+      "purpose": "distinct composition parsing, missingness, unit or invalid-value scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.204821+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "synthetic_only": true
+      }
+    },
+    {
+      "dataset_id": "DV-XRF-elemental-missing",
+      "path": "datasets/xrf_elemental-missing.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "case": "elemental-missing"
+      },
+      "purpose": "distinct composition parsing, missingness, unit or invalid-value scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.206283+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "synthetic_only": true
+      }
+    },
+    {
+      "dataset_id": "DV-XRF-unit-boundary",
+      "path": "datasets/xrf_unit-boundary.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "case": "unit-boundary"
+      },
+      "purpose": "distinct composition parsing, missingness, unit or invalid-value scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.207615+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "synthetic_only": true
+      }
+    },
+    {
+      "dataset_id": "DV-XRF-holdout-conflict",
+      "path": "holdout/datasets/xrf_holdout-conflict.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "case": "holdout-conflict"
+      },
+      "purpose": "distinct composition parsing, missingness, unit or invalid-value scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.208796+00:00",
+      "holdout": true,
+      "expected_outputs": {
+        "synthetic_only": true
+      }
+    },
+    {
+      "dataset_id": "DV-IMPACT-metered-recovery",
+      "path": "datasets/impact_metered-recovery.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "scenario": "metered-recovery"
+      },
+      "purpose": "distinct water, energy, product and missing-factor impact scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.210046+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "co2e": "unavailable_without_external emission factor"
+      }
+    },
+    {
+      "dataset_id": "DV-IMPACT-no-product",
+      "path": "datasets/impact_no-product.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "scenario": "no-product"
+      },
+      "purpose": "distinct water, energy, product and missing-factor impact scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.211258+00:00",
+      "holdout": false,
+      "expected_outputs": {
+        "co2e": "unavailable_without_external emission factor"
+      }
+    },
+    {
+      "dataset_id": "DV-IMPACT-holdout-factor-gap",
+      "path": "holdout/datasets/impact_holdout-factor-gap.json",
+      "generator_version": "independent-corpus-1.0",
+      "seed": 731942,
+      "generation_parameters": {
+        "scenario": "holdout-factor-gap"
+      },
+      "purpose": "distinct water, energy, product and missing-factor impact scenario",
+      "classification": "synthetic software validation only",
+      "created_at_utc": "2026-12-14T15:07:54.212559+00:00",
+      "holdout": true,
+      "expected_outputs": {
+        "co2e": "unavailable_without_external emission factor"
+      }
+    }
+  ]
+}

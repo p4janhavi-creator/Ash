@@ -1,0 +1,15 @@
+{
+  "data_type": "synthetic_impact_inputs",
+  "sample_id": "SYN-IMPACT-metered-recovery",
+  "freshwater_input_m3": 2.5,
+  "process_water_m3": 2.5,
+  "recovered_water_m3": 1.1,
+  "energy_kwh": 41,
+  "recovered_product_kg": 6.2,
+  "generation_parameters": {
+    "scenario": "metered-recovery"
+  },
+  "expected_outputs": {
+    "co2e": "unavailable_without_external emission factor"
+  }
+}

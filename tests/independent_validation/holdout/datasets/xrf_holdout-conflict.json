@@ -1,0 +1,27 @@
+{
+  "data_type": "synthetic_xrf_record",
+  "sample_id": "SYN-XRF-holdout-conflict",
+  "composition_type": "oxide",
+  "measurements": [
+    {
+      "analyte": "CaO",
+      "value": -2,
+      "unit": "wt%"
+    },
+    {
+      "analyte": "SO3",
+      "value": 140,
+      "unit": "wt%"
+    }
+  ],
+  "provenance": {
+    "source_name": "independent synthetic generator",
+    "ingestion_format": "json"
+  },
+  "generation_parameters": {
+    "case": "holdout-conflict"
+  },
+  "expected_outputs": {
+    "synthetic_only": true
+  }
+}

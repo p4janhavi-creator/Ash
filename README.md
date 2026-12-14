@@ -31,6 +31,14 @@ uvicorn app.main:app --reload
 
 API docs: http://127.0.0.1:8000/docs
 
+## Dashboard activity ownership
+
+`GET /api/v1/dashboard/summary` keeps its existing counter keys, which count records associated with registered samples classified as real. Synthetic/demo records and artifacts that cannot be linked to a registered sample remain available in the additive `synthetic_demo` and `orphaned` sections, with recent activity and category counts. The response also reports limitations for unassociated records. Aggregation does not delete or rewrite historical artifacts; report retrieval continues through the reports API.
+
+## Engineering workspace (Milestones 7–8)
+
+The React/Vite operator workspace lives in `frontend/`. Start the backend with `uvicorn app.main:app --reload`, then in a second PowerShell terminal run `Set-Location frontend; npm install; npm run dev`. See [Milestones 7–8 architecture and limitations](docs/milestones7_8.md) for simulation boundaries, impact methods, API routes and exact test commands. Process simulation currently validates configured flows and stream snapshots; unmodelled stage transformations remain explicitly incomplete.
+
 ## Data layout
 
 ```text

@@ -1,0 +1,51 @@
+[
+  {
+    "defect_id": "IV-DEF-001",
+    "severity": "Medium",
+    "affected_module": "Workflow/report integration",
+    "test_id": "IV-E2E-A",
+    "reproduction": "Run complete workflow then GET /api/v1/reports/{workflow.results.technical_report.report_id}.",
+    "expected": "HTTP 200 report body returned.",
+    "actual_before_fix": "HTTP 404; workflow report store and direct report store differed.",
+    "root_cause": "Retrieval endpoint only queried the direct report service store.",
+    "proposed_correction": "Fall back to workflow report store when direct report lookup misses.",
+    "change_reference": "Current uncommitted diff: app/api/routes.py get_technical_report.",
+    "regression": "tests/independent_validation/system_tests/test_end_to_end_scenarios.py::test_scenario_a_full_evidence_workflow_and_report",
+    "status": "fixed and regression passing; original failure retained in reports/DEFECT_EVIDENCE.md"
+  },
+  {
+    "defect_id": "IV-DEF-002",
+    "severity": "Medium",
+    "affected_module": "Dashboard/reporting",
+    "test_id": "IV-LIVE-01",
+    "reproduction": "Start API against existing development workspace and GET /api/v1/dashboard/summary.",
+    "expected": "Operational activity is clearly separated from synthetic tests/development artifacts.",
+    "actual_before_fix": "Zero samples but dashboard reported prior synthetic workflows, diffraction/composition records, one optimisation result and 20 technical reports.",
+    "root_cause": "Dashboard scans shared ignored data/processed stores; there is no environment or synthetic-data classification filter.",
+    "proposed_correction": "Classify all artifacts against registered sample ownership and provenance; separate synthetic/demo and orphan counters/activity; preserve historical records.",
+    "change_reference": "app/services/dashboard_activity.py; GET /api/v1/dashboard/summary; SampleCreate record_classification; frontend Overview.",
+    "regression": "tests/unit/test_dashboard_activity.py (9 distinct cases), frontend/src/App.test.tsx synthetic/orphan separation assertion.",
+    "verification": "Backend full suite 151 passed; frontend 5 passed and production build passed.",
+    "status": "fixed and regression passing"
+  },
+  {
+    "defect_id": "IV-LIMIT-001",
+    "severity": "High limitation",
+    "affected_module": "Process simulation",
+    "test_id": "IV-SIM-01",
+    "reproduction": "Run configured stage with known inlet/outlet stream masses.",
+    "expected": "Stage model calculates transformation, resources and validated closure.",
+    "actual": "Configured stream difference is reported; stage status remains partial and changes_calculated false.",
+    "root_cause": "No validated process stage transformation models are registered.",
+    "status": "unresolved by design; no actual process simulation claim"
+  },
+  {
+    "defect_id": "IV-LIMIT-002",
+    "severity": "High limitation",
+    "affected_module": "Data access/security",
+    "test_id": "IV-SEC-01",
+    "expected": "Authenticated, authorized sample-scoped access.",
+    "actual": "No authentication or authorization implementation exists.",
+    "status": "not implemented; deployment access control not validated"
+  }
+]

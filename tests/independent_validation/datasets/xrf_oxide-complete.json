@@ -1,0 +1,32 @@
+{
+  "data_type": "synthetic_xrf_record",
+  "sample_id": "SYN-XRF-oxide-complete",
+  "composition_type": "oxide",
+  "measurements": [
+    {
+      "analyte": "CaO",
+      "value": 42,
+      "unit": "wt%"
+    },
+    {
+      "analyte": "SO3",
+      "value": 39,
+      "unit": "wt%"
+    },
+    {
+      "analyte": "SiO2",
+      "value": 2,
+      "unit": "wt%"
+    }
+  ],
+  "provenance": {
+    "source_name": "independent synthetic generator",
+    "ingestion_format": "json"
+  },
+  "generation_parameters": {
+    "case": "oxide-complete"
+  },
+  "expected_outputs": {
+    "synthetic_only": true
+  }
+}

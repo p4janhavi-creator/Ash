@@ -1,0 +1,16 @@
+{
+  "holdout_version": "1.0",
+  "initial_run_only": true,
+  "no_tuning_performed": true,
+  "holdout_datasets_total": 4,
+  "holdout_test_cases_executed": 2,
+  "passed": 2,
+  "failed": 0,
+  "blocked": 0,
+  "not_exercised": ["DV-XRD-holdout-low-signal", "DV-IMPACT-holdout-factor-gap"],
+  "cases": [
+    {"test_id":"IV-ING-01","dataset_id":"DV-XRF-holdout-conflict","result":"passed","actual":"Negative/out-of-range measurements rejected by strict XRF schema"},
+    {"test_id":"IV-DIF-01","dataset_id":"DV-XRD-holdout-shifted-noisy","result":"passed","actual":"Generated peak centers recovered within configured test tolerance"}
+  ],
+  "interpretation": "This establishes only behavior on two synthetic holdout cases. It does not establish mineral identification accuracy, industrial validity, or full holdout coverage. A new holdout version is required to confirm future changes."
+}

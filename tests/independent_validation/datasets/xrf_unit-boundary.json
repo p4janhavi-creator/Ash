@@ -1,0 +1,27 @@
+{
+  "data_type": "synthetic_xrf_record",
+  "sample_id": "SYN-XRF-unit-boundary",
+  "composition_type": "elemental",
+  "measurements": [
+    {
+      "analyte": "CaO",
+      "value": 420000,
+      "unit": "ppm"
+    },
+    {
+      "analyte": "SO3",
+      "value": 390000,
+      "unit": "ppm"
+    }
+  ],
+  "provenance": {
+    "source_name": "independent synthetic generator",
+    "ingestion_format": "json"
+  },
+  "generation_parameters": {
+    "case": "unit-boundary"
+  },
+  "expected_outputs": {
+    "synthetic_only": true
+  }
+}
