@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "data_type": "mineral_reference_registry",
+  "reference_count": 0,
+  "structure_count": 0,
+  "pattern_count": 0,
+  "mineral_references": [],
+  "structure_references": [],
+  "diffraction_patterns": [],
+  "notice": "An empty registry contains no mineral references and is not a diffraction pattern."
+}
